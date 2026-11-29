@@ -201,3 +201,4 @@ class App(ctk.CTk):
         self.banner.pack(side="right", padx=20)
 
         s1 = ctk.CTkFrame(main, fg_color=BG_CARD, corner_radius=16, border_width=1, border_color=BORDER)
+        s1.pack(fill="x", pady=(0, 14))
